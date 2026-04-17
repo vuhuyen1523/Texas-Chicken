@@ -1,0 +1,568 @@
+/* ====== PAY PAGE ====== */
+.pay-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 100px 20px 60px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.pay-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pay-title {
+  font-size: 36px;
+  font-weight: 800;
+  color: #9a3324;
+  margin-bottom: 40px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 4px rgba(154, 51, 36, 0.2);
+}
+
+/* ====== LAYOUT ====== */
+.pay-layout {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 30px;
+  align-items: start;
+}
+
+/* ====== FORM SECTION ====== */
+.pay-form-section {
+  background: #fff;
+  padding: 35px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pay-form-section:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.pay-section {
+  margin-bottom: 35px;
+}
+
+.pay-section-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #9a3324;
+  display: inline-block;
+}
+
+/* ====== INPUT GROUPS ====== */
+.pay-row-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.pay-input-group {
+  margin-bottom: 5px;
+}
+
+.pay-label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 8px;
+}
+
+.pay-required {
+  color: #dc3545;
+  margin-left: 3px;
+  font-weight: 700;
+}
+
+/* ====== INPUT & SELECT STYLING ====== */
+.pay-input,
+.pay-select {
+  width: 100%;
+  padding: 14px 16px;
+  font-size: 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  outline: none;
+  background: #fafafa;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  font-family: inherit;
+}
+
+.pay-input:hover,
+.pay-select:hover {
+  border-color: #c0c0c0;
+  background: #fff;
+}
+
+.pay-input:focus,
+.pay-select:focus {
+  border-color: #9a3324;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(154, 51, 36, 0.1);
+  transform: translateY(-1px);
+}
+
+.pay-input::placeholder {
+  color: #999;
+  font-size: 14px;
+}
+
+/* Custom Select Arrow */
+.pay-select {
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16'%3E%3Cpath fill='%23333' d='M8 11L3 6h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 16px center;
+  background-size: 16px;
+  padding-right: 45px;
+}
+
+/* Error States */
+.pay-input-error {
+  border-color: #dc3545 !important;
+  background: #fff5f5 !important;
+  animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.pay-error-text {
+  display: block;
+  color: #dc3545;
+  font-size: 13px;
+  margin-top: 6px;
+  margin-bottom: 10px;
+  font-weight: 500;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(-5px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* ====== PAYMENT METHOD ====== */
+.pay-method {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px 20px;
+  border: 2px solid #e0e0e0;
+  border-radius: 14px;
+  margin-bottom: 14px;
+  cursor: pointer;
+  background: #fafafa;
+  transition: all 0.3s ease;
+}
+
+.pay-method:hover {
+  border-color: #9a3324;
+  background: #fff;
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(154, 51, 36, 0.1);
+}
+
+.pay-method-active {
+  border-color: #9a3324 !important;
+  background: linear-gradient(135deg, #fff3f0 0%, #ffe8e0 100%) !important;
+  box-shadow: 0 4px 20px rgba(154, 51, 36, 0.15) !important;
+  transform: scale(1.02) !important;
+}
+
+.pay-radio {
+  width: 20px;
+  height: 20px;
+  margin-top: 2px;
+  cursor: pointer;
+  accent-color: #9a3324;
+  flex-shrink: 0;
+}
+
+.pay-method-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 4px;
+}
+
+.pay-method-desc {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.4;
+}
+
+/* ====== BUTTON ====== */
+.pay-button {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 700;
+  color: #fff;
+  background: linear-gradient(135deg, #9a3324 0%, #7d271c 100%);
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 25px rgba(154, 51, 36, 0.35);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-top: 10px;
+}
+
+.pay-button:hover {
+  background: linear-gradient(135deg, #7d271c 0%, #631f16 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(154, 51, 36, 0.45);
+}
+
+.pay-button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 15px rgba(154, 51, 36, 0.3);
+}
+
+/* ====== ORDER SUMMARY ====== */
+.pay-summary-section {
+  position: sticky;
+  top: 120px;
+}
+
+.pay-summary-card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.pay-summary-card:hover {
+  box-shadow: 0 15px 50px rgba(0, 0, 0, 0.15);
+}
+
+.pay-summary-title {
+  font-size: 22px;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 25px;
+  padding-bottom: 15px;
+  border-bottom: 3px solid #9a3324;
+}
+
+.pay-products-list {
+  max-height: 400px;
+  overflow-y: auto;
+  margin-bottom: 20px;
+}
+
+.pay-products-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.pay-products-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.pay-products-list::-webkit-scrollbar-thumb {
+  background: #9a3324;
+  border-radius: 10px;
+}
+
+.pay-product-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+}
+
+.pay-product-row:hover {
+  background: #e9ecef;
+  transform: translateX(5px);
+}
+
+.pay-product-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.pay-product-row:hover .pay-product-img {
+  transform: scale(1.1);
+  border-color: #9a3324;
+}
+
+.pay-product-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.pay-product-name {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 6px;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.pay-product-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.pay-option-tag {
+  font-size: 11px;
+  color: #666;
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.pay-product-qty {
+  font-size: 13px;
+  color: #666;
+  font-weight: 500;
+}
+
+.pay-product-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #9a3324;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.pay-empty-cart {
+  text-align: center;
+  padding: 40px 20px;
+  color: #999;
+  font-size: 15px;
+}
+
+.pay-divider {
+  height: 2px;
+  background: linear-gradient(to right, transparent, #e0e0e0, transparent);
+  margin: 20px 0;
+}
+
+.pay-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.pay-summary-value {
+  font-weight: 600;
+  color: #333;
+}
+
+.pay-free-shipping {
+  color: #28a745;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.pay-total-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 20px;
+  font-weight: 700;
+  color: #222;
+  padding-top: 15px;
+  margin-top: 5px;
+  border-top: 2px solid #9a3324;
+}
+
+.pay-total-amount {
+  color: #9a3324;
+  font-size: 24px;
+}
+
+.pay-back-link {
+  display: inline-block;
+  margin-top: 25px;
+  font-size: 14px;
+  color: #9a3324;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 15px;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.pay-back-link:hover {
+  background: #fff3f0;
+  transform: translateX(-5px);
+  text-decoration: none;
+}
+/* Thêm vào file Payment.css */
+
+/* Discount Row */
+.pay-discount-row {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.pay-discount-amount {
+  color: #28a745 !important;
+  font-weight: 700;
+}
+
+/* Coupon Applied Badge */
+.pay-coupon-applied {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 10px 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 600;
+  margin: 10px 0;
+  animation: fadeInScale 0.3s ease;
+}
+
+@keyframes fadeInScale {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Savings Info */
+.pay-savings-info {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 15px 0 10px 0;
+  box-shadow: 0 4px 15px rgba(240, 147, 251, 0.4);
+}
+
+/* Summary Row Enhancement */
+.pay-summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  font-size: 15px;
+}
+
+.pay-summary-value {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Total Row Enhancement */
+.pay-total-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.pay-total-amount {
+  color: #9a3324;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* Free Shipping Badge */
+.pay-free-shipping {
+  color: #28a745;
+  font-weight: 600;
+  background: #d4edda;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+/* Divider */
+.pay-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #ddd, transparent);
+  margin: 15px 0;
+}
+
+/* Product Options in Summary */
+.pay-product-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 5px;
+}
+
+.pay-option-tag {
+  background: #f8f9fa;
+  color: #666;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11px;
+  border: 1px solid #e9ecef;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .pay-coupon-applied {
+    font-size: 12px;
+    padding: 8px 12px;
+  }
+  
+  .pay-savings-info {
+    font-size: 13px;
+    padding: 10px;
+  }
+  
+  .pay-total-amount {
+    font-size: 20px;
+  }
+  
+  .pay-discount-row {
+    flex-wrap: wrap;
+  }
+}

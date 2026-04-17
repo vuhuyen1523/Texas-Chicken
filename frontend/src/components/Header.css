@@ -1,0 +1,376 @@
+.bg {
+  background: #2c2925;
+  width: 100%;
+  height: 80px;
+  position: fixed;
+  z-index: 999;
+  padding: 0 20px;
+}
+
+.logo {
+  height: 70px;
+  width: auto;
+  transition: height 0.3s ease;
+}
+
+.mobile-menu-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  color: #f8b02d;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1000;
+  transition: color 0.3s ease;
+}
+
+.mobile-menu-toggle:hover {
+  color: white;
+}
+
+nav {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.menu {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.menu li {
+  display: inline-block;
+  margin-right: 25px;
+  position: relative;
+}
+
+.menu li a {
+  text-decoration: none;
+  color: #f8b02d;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.menu li a:hover {
+  color: white;
+}
+
+.menu li a.active {
+  color: white;
+}
+
+.submenu {
+  margin-top: 3px;
+  list-style: none;
+  position: absolute;
+  left: -100px;
+  display: none;
+  background: #ffffff;
+  border-radius: 15px;
+  grid-template-columns: repeat(6, 100px);
+  z-index: 9999;
+  padding-left: 10px;
+  min-width: 650px;
+}
+
+.menu li:hover .submenu,
+.submenu:hover {
+  display: grid;
+}
+
+.submenu li {
+  margin: 15px 0px;
+  list-style: none;
+}
+
+.submenu li a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+}
+
+.submenu li a:hover {
+  color: #f8b02d;
+}
+
+.submenu-img {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.submenu li a span {
+  color: #9a3324;
+  font-size: 12.5px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.submenu li a:hover span {
+  color: #f8b02d;
+}
+
+.menu li button {
+  background-color: transparent;
+  border: none;
+  color: #f8b02d;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+.menu li button:hover {
+  color: white;
+}
+
+@media screen and (max-width: 1400px) {
+  .menu {
+    gap: 5px;
+    margin-top: -130px;
+  }
+
+  .submenu {
+    grid-template-columns: repeat(5, 95px);
+    min-width: 550px;
+  }
+}
+
+@media screen and (max-width: 1200px) {
+  .menu {
+    gap: 5px;
+  }
+
+  .submenu {
+    grid-template-columns: repeat(4, 90px);
+    min-width: 400px;
+    left: auto;
+    right: 0;
+    transform: none;
+  }
+
+  .submenu-img {
+    width: 60px;
+    height: 60px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .bg {
+    height: 70px;
+    padding: 0 15px;
+  }
+
+  .logo {
+    height: 55px;
+  }
+
+  .mobile-menu-toggle {
+    display: block;
+    order: 3;
+  }
+
+  nav {
+    position: fixed;
+    top: 70px;
+    left: -100%;
+    width: 300px;
+    height: calc(100vh - 70px);
+    background: #2c2925;
+    transition: left 0.3s ease;
+    overflow-y: auto;
+    border-right: 2px solid #f8b02d;
+    z-index: 998;
+  }
+
+  nav.mobile-active {
+    left: 0;
+  }
+
+  .menu {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    width: 100%;
+    padding: 20px 0;
+    margin-top: 10px;
+  }
+
+  .menu > li {
+    width: 100%;
+    border-bottom: 1px solid rgba(248, 176, 45, 0.2);
+  }
+
+  .menu > li > a,
+  .menu > li > button {
+    display: block;
+    padding: 15px 20px;
+    width: 100%;
+    text-align: left;
+    font-size: 14px;
+  }
+
+  .submenu {
+    position: static;
+    display: none;
+    margin: 0;
+    transform: none;
+    grid-template-columns: repeat(2, 1fr);
+    background: #3a3632;
+    border-radius: 0;
+    padding: 10px;
+    min-width: auto;
+    box-shadow: none;
+  }
+
+  .menu li:hover .submenu {
+    display: none;
+  }
+
+  .menu li.menu-dropdown.active .submenu {
+    display: grid;
+  }
+
+  .submenu li {
+    margin: 10px 5px;
+  }
+
+  .submenu-img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .submenu li a span {
+    font-size: 11px;
+  }
+
+  .menu > li > button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .menu > li > button::before {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .bg {
+    height: 65px;
+  }
+
+  .logo {
+    height: 50px;
+  }
+
+  nav {
+    top: 65px;
+    height: calc(100vh - 65px);
+    width: 280px;
+  }
+
+  .submenu {
+    grid-template-columns: 1fr;
+  }
+
+  .submenu-img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .submenu li a span {
+    font-size: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .bg {
+    height: 60px;
+    padding: 0 10px;
+  }
+
+  .logo {
+    height: 45px;
+  }
+
+  .mobile-menu-toggle {
+    font-size: 22px;
+    padding: 8px;
+  }
+
+  nav {
+    top: 60px;
+    height: calc(100vh - 60px);
+    width: 250px;
+  }
+
+  .menu > li > a,
+  .menu > li > button {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+
+  .submenu-img {
+    width: 60px;
+    height: 60px;
+  }
+
+  .submenu li a span {
+    font-size: 11px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .bg {
+    height: 55px;
+  }
+
+  .logo {
+    height: 40px;
+  }
+
+  nav {
+    top: 55px;
+    height: calc(100vh - 55px);
+    width: 220px;
+  }
+
+  .menu > li > a,
+  .menu > li > button {
+    font-size: 12px;
+  }
+
+  .submenu-img {
+    width: 50px;
+    height: 50px;
+  }
+
+  .submenu li a span {
+    font-size: 10px;
+  }
+}
+
+@media screen and (max-width: 992px) {
+  .mobile-menu-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 997;
+  }
+
+  .mobile-menu-overlay.active {
+    display: block;
+  }
+}

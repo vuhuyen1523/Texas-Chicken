@@ -1,0 +1,443 @@
+.head {
+    z-index: 100;
+    position: fixed;
+}
+.inner-banner img {
+    width: 100%;
+    margin-top: 80px;
+    filter: brightness(0.65);
+}
+.inner-banner p {
+    color: #f8b02d;
+    font-size: 45px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: -230px;
+    position: relative;
+}
+.intro1 {
+    margin-top: 180px;
+    padding: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+.txt1 {
+    flex: 1;
+    padding-right: 20px;
+}
+.txt1 h1 {
+    font-size: 36px;
+    font-weight: bold;
+    color: #9a3324;
+    margin-bottom: 20px;
+}
+.txt1 p {
+    text-align: justify;
+    font-size: 15px;
+    line-height: 1.5;
+}
+.video-btn {
+    z-index: 1;
+    position: absolute;
+    top: 130%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    background-color: rgba(255, 255, 255, 0.55);
+    border-radius: 50%;
+    width: 130px;
+    height: 130px;
+    cursor: pointer;
+}
+.pl-icon-bg {
+    z-index: 1;
+    position: absolute;
+    top: 130%;
+    left: 70%;
+    transform: translate(-50%, -50%);
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    color: #9a3324;
+    font-size: 25px;
+}
+.modal-vid {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+}
+.modal-content-vid {
+    padding: 20px;
+    max-width: 700px;
+}
+.close {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.close:hover,
+.close:focus {
+    color: #aaa;
+    text-decoration: none;
+    cursor: pointer;
+}
+.intro-1950 h1 {
+    background-color: #9a3324;
+    padding: 20px;
+    text-align: center;
+    color: #f8b02d;
+    font-size: 40px;
+    font-weight: bold;
+}
+.arrow-down {
+    margin-left: 630px;
+    margin-top: -27px;
+    width: 0;
+    height: 0;
+    border-left: 15px solid transparent;
+    border-right: 15px solid transparent;
+    border-top: 18px solid #9a3324;
+}
+.year {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: #9a3324;
+}
+.gt {
+    display: flex;
+    padding-bottom: 50px;
+}
+.gt1 {
+    margin-left: 190px;
+    margin-top: 40px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt1 p {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+}
+.gt2 {
+    margin-left: 50px;
+    margin-top: 15px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt2 p {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+}
+.gt3 {
+    margin-left: 50px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt3 p {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.5;
+}
+.gt4 {
+    margin-top: 320px;
+    margin-left: -170px;
+    width: 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt4 p {
+    margin-top: -65px;
+    margin-left: -140px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.intro-1960 {
+    background-color: #a39382;
+}
+.intro-1960 h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    padding-top: 30px;
+}
+.gt11 {
+    margin-left: 260px;
+    margin-top: 25px;
+    width: 240px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt11 p {
+    margin-top: -110px;
+    margin-left: 35px;
+    color: #f8b02d;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt12 {
+    margin-left: 60px;
+    margin-top: 105px;
+    width: 180px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt12 p {
+    margin-top: 10px;
+    margin-left: 20px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt13 {
+    margin-left: 55px;
+    margin-top: 175px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt13 p {
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.intro-1970 {
+    background-color: #4a773c;
+    margin-top: -34px;
+}
+.intro-1970 h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    padding-top: 30px;
+}
+.gt21 {
+    margin-left: 155px;
+    margin-top: 220px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt21 p {
+    color: white;
+    margin-top: 10px;
+    margin-left: 15px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt22 {
+    margin-left: 60px;
+    margin-top: 150px;
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt22 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt23 {
+    margin-left: 250px;
+    width: 5px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt23 p {
+    margin-left: -190px;
+    margin-top: -10px;
+    color: white;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt24 {
+    margin-top: 240px;
+    margin-left: -170px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt24 p {
+    margin-top: -110px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt25 {
+    margin-top: 240px;
+    margin-left: 60px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt25 p {
+    color: white;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.intro-1980 {
+    background-color: #d14124;
+    margin-top: -34px;
+}
+.intro-1980 h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    padding-top: 30px;
+}
+.gt31 {
+    margin-left: 155px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt31 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt32 {
+    margin-left: 70px;
+    margin-top: 70px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt32 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt33 {
+    margin-left: 50px;
+    margin-top: 100px;
+    width: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt33 p {
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt34 {
+    margin-top: 100px;
+    margin-left: 90px;
+    width: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt34 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.intro-1981 {
+    background-color: #3a5382;
+    margin-top: -34px;
+}
+.intro-1981 h1 {
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    padding-top: 30px;
+}
+.gt41 {
+    margin-left: 155px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt41 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt42 {
+    margin-left: 70px;
+    margin-top: 70px;
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt42 p {
+    color: white;
+    margin-top: 10px;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}
+.gt43 {
+    margin-left: 50px;
+    margin-top: 100px;
+    width: 155px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gt43 p {
+    margin-top: 10px;
+    color: white;
+    font-size: 14px;
+    text-align: justify;
+    line-height: 1.5;
+}

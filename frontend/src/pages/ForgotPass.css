@@ -1,0 +1,111 @@
+.forgot-bg {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+  
+  .forgot-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(60%);
+  }
+  
+  .forgot-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    padding: 40px 50px;
+    text-align: center;
+    width: 400px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+  }
+  
+  .forgot-form h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+    color: #b34719;
+  }
+  
+  .forgot-form p {
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .forgot-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 16px;
+  }
+  
+  .text-danger {
+    color: red;
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  .text-success {
+    color: green;
+    display: block;
+    margin-bottom: 10px;
+  }
+  
+  .btn-forgot {
+    width: 100%;
+    background-color: #b34719;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn-forgot:hover {
+    background-color: #8f3713;
+  }
+  
+  .btn-back-login {
+    background: none;
+    border: none;
+    margin-top: 15px;
+    color: #b34719;
+    cursor: pointer;
+    font-weight: bold;
+  }
+  
+  .btn-back-login:hover {
+    text-decoration: underline;
+  }
+  
+  .icon-back-home {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    font-size: 20px;
+    color: white;
+  }  
+
+  .input-contain {
+    position: relative;
+    width: 100%;
+  }
+  
+  .toggle-password-forgot {
+    font-size: 18px;
+    position: absolute;
+    right: 0px;
+    top: 13px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #666;
+  }  

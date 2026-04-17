@@ -1,0 +1,345 @@
+.login-bg img {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+@media (min-width: 525px) {
+  .content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 750px;
+    max-width: 90%;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  }
+
+  .signup,
+  .login {
+    flex: 1;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.6s ease;
+  }
+
+  /* Quên mật khẩu */
+  .forgot-pass {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    cursor: pointer;
+    position: absolute;
+    margin-top: -45px;
+    right: 5%;
+    font-size: 14px;
+    color: #555;
+  }
+
+  /* Phần nền cam chuyển đổi */
+  .switch {
+    position: absolute;
+    width: 50%;
+    height: 100%;
+    background-color: #b34719;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.6s ease;
+    z-index: 2;
+  }
+
+  .switch.left {
+    right: 50%;
+  }
+
+  .switch.right {
+    right: 0;
+  }
+
+  .switch-backg {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    margin-top: 200px;
+  }
+
+  /* Panel trái và phải */
+  .left-panel,
+  .right-panel {
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    position: relative;
+  }
+
+  .left-panel button,
+  .right-panel button {
+    cursor: pointer;
+    border: 2px solid #fff;
+    padding: 10px 25px;
+    font-size: 18px;
+    font-weight: bold;
+    background-color: transparent;
+    color: #fff;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+  }
+
+  .left-panel button:hover,
+  .right-panel button:hover {
+    background-color: #fff;
+    color: #b34719;
+  }
+
+  /* Nút về trang chủ */
+  .back-home {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    position: absolute;
+    top: -40%;
+    left: 3%;
+    transition: color 0.3s ease;
+  }
+  
+  /* đảm bảo icon và text luôn cách nhau 8px */
+  .back-home .icon-back-home {
+    font-size: 18px;
+  }
+  
+  .back-home .txt-back-home {
+    margin-top: 12px;
+    margin-left: 40px;
+    font-size: 16px;
+  }  
+
+  .back-home:hover,
+  .back-home:hover .icon-back-home {
+    color: #f5b041;
+  }
+
+  /* Ẩn các phần dành cho màn nhỏ */
+  .toggle-form-btn,
+  .back-home-small,
+  .move-page {
+    display: none;
+  }
+}
+
+@media (max-width: 525px) {
+  .content {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300px;
+    max-width: 90%;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    justify-content: space-between;
+    display: flex;
+    overflow: hidden;
+  }
+  .back-home-small {
+    color: black;
+  }
+  .toggle-form-btn {
+    display: block;
+    background-color: transparent;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+    margin: 20px auto;
+    border-radius: 5px;
+  }
+  .signup, .login {
+    flex: 1;
+    padding: 40px 30px;
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .signup.show, .login.show {
+    display: block;
+  }
+  .forgot-pass {
+    border: none;
+    outline: none;
+    background-color: transparent;
+    cursor: pointer;
+    position: absolute;
+    margin-top: -50px;
+    right: 7%;
+  }
+  .switch {
+    display: none;
+  }
+  .move-page {
+    text-align: center;
+    border-top: 1px solid #ccc;
+    margin-top: 7px;
+  }
+  .btn-move-page {
+    margin-top: 7px;
+    font-weight: bold;
+    background-color: #b34719;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  .btn-move-page:hover {
+    background-color: #a63a00;
+  }
+}
+
+.signup h1, .login h1 {
+  margin-bottom: 30px;
+  color: #7d2c01;
+  font-size: 27px;
+  text-align: center;
+}
+.inp-sig, .inp-log {
+  width: 93%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 5px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+}
+.inp-sig:focus, .inp-log:focus {
+  outline: none;
+  border-color: #7d2c01;
+  box-shadow: 0px 0px 5px rgba(125, 44, 1, 0.3);
+}
+.text-danger {
+  color: #e74c3c;
+  font-size: 14px;
+  margin-top: -13px;
+  margin-bottom: 10px;
+  display: block;
+  position: relative;
+  z-index: 10;
+}
+.toggle-password, .toggle-login-password {
+  position: absolute;
+  color: #888;
+  font-size: 15px;
+  transition: color 0.3s;
+  border: none;
+  cursor: pointer;
+  background-color: transparent;
+  right: 1px;
+  top: 20%;
+}
+.input-contain {
+  position: relative;
+  width: 100%;
+}
+.forgot-pass:hover {
+  color: #7d2c01;
+}
+.btn-out {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn-signup, .btn-login {
+  font-weight: bold;
+  background-color: #b34719;
+  color: white;
+  border: none;
+  margin-top: 15px;
+  padding: 12px 18px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.btn-signup:hover, .btn-login:hover {
+  background-color: #a63a00;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: 999;
+}
+
+.terms-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+  width: 90%;
+  max-width: 800px;
+  max-height: 90vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Popup modal điều khoản */
+.terms-modal {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto; /* scroll mượt */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: fadeIn 0.3s ease forwards;
+  scroll-behavior: smooth; /* scroll mượt */
+}
+
+/* Nút đóng */
+.close-btn {
+  display: inline-block;
+  margin-top: 1.5rem;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+/* Typography modal */
+.terms-modal h1 { font-size: 1.8rem; margin-bottom: 1rem; color: #333; display: flex; justify-content: center; align-items: center; }
+.terms-modal h2 { font-size: 1.4rem; margin-top: 1.5rem; margin-bottom: 0.8rem; color: #555; }
+.terms-modal h3 { font-size: 1.2rem; margin-top: 1rem; margin-bottom: 0.6rem; color: #666; }
+.terms-modal p { line-height: 1.6; margin-bottom: 1rem; color: #444; }
+.terms-modal ul { margin-left: 1.5rem; margin-bottom: 1rem; }
+.terms-modal a { color: #007bff; text-decoration: none; }
+.terms-modal a:hover { text-decoration: underline; }
+
+/* Responsive */
+@media (max-width: 525px) {
+  .terms-popup {
+    width: 95%;
+  }
+  .terms-modal {
+    padding: 1.5rem;
+    max-height: 85vh;
+  }
+}

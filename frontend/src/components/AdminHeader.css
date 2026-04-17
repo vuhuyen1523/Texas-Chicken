@@ -1,0 +1,32 @@
+.bg-ad-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 17px;
+  background-color: #2c2925;
+  position: fixed;
+  top: 0;
+  z-index: 1000;
+  width: 79%;
+}
+.ad-title-head {
+  color: #f8b02d;
+  font-weight: bold;
+  font-size: 25px;
+}
+.icon-container {
+  display: flex;
+  align-items: center;
+  color: #f8b02d;
+  position: relative;
+}
+.head-icon-ad {
+  margin: 0 15px;
+  cursor: pointer;
+}
+.head-icon-ad:hover {
+  color: white;
+}
+.icon-ad-in-head {
+  color: #f8b02d;
+}

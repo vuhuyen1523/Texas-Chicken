@@ -1,0 +1,1062 @@
+/* .bg-profile {
+  min-height: 100vh;
+  background: #9a3324;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.profile-sidebar {
+  width: 280px;
+  background: #b34719;
+  padding: 30px 20px;
+  color: white;
+}
+
+.back-to-home-pro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: #b34719;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 30px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.back-to-home-pro:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.icon-back-pro {
+  font-size: 16px;
+  padding-top: 3px;
+}
+
+.profile-avatar-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  position: relative;
+  border-radius: 50%;
+  border: 4px solid #e6bb5c;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-upload-label {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #e6bb5c;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 3px solid white;
+  transition: background 0.3s;
+}
+
+.avatar-upload-label:hover {
+  background: #cc9e53;
+}
+
+.avatar-upload-label svg {
+  font-size: 14px;
+  color: white;
+}
+
+.profile-username {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+}
+
+.profile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  width: 100%;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.menu-item.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+.menu-item svg {
+  font-size: 18px;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 69, 69, 0.2);
+}
+
+.profile-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.info-section h2,
+.password-section h2 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+  font-weight: bold;
+}
+
+.info-form,
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #666;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #e6bb5c;
+  outline: none;
+}
+
+.address-input-wrapper {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.edit-address-btn {
+  padding: 10px 15px;
+  background: #e6bb5c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.edit-address-btn:hover {
+  background: #cc9e53;
+}
+
+.btn-update {
+  padding: 12px 32px;
+  background: #e6bb5c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 10px;
+}
+
+.btn-update:hover {
+  background: #cc9e53;
+  transform: translateY(-2px);
+}
+
+.overlay-pro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.select-address-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.form-address-pro {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.form-address-pro:focus {
+  border-color: #e6bb5c;
+}
+
+.select-address-pro {
+  margin-bottom: 5px;
+}
+
+.update-address-btn button:first-child {
+  background: #e6bb5c;
+  color: white;
+  margin-right: 10px;
+  outline: none;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+
+.update-address-btn button:first-child:hover {
+  background: #cc9e53;
+}
+
+.update-address-btn button:last-child {
+  background: #f0f0f0;
+  color: #333;
+  outline: none;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+}
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password-profile {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+} */
+
+/* ===== Background tổng ===== */
+.bg-profile {
+  min-height: 100vh;
+  background: #9a3324;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ===== Khung chứa profile ===== */
+.profile-container {
+  max-width: 1200px;
+  width: 100%;
+  display: flex;
+  gap: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ===== Sidebar trái ===== */
+.profile-sidebar {
+  width: 280px;
+  background: #b34719;
+  padding: 30px 20px;
+  color: white;
+}
+
+/* Button quay lại */
+.back-to-home-pro {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: #b34719;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 30px;
+  padding: 10px;
+  border-radius: 8px;
+  transition: background 0.3s;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.back-to-home-pro:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.icon-back-pro {
+  font-size: 16px;
+  padding-top: 3px;
+}
+
+/* Avatar */
+.profile-avatar-section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.profile-avatar {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 15px;
+  position: relative;
+  border-radius: 50%;
+  border: 4px solid #e6bb5c;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.profile-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.avatar-upload-label {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #e6bb5c;
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: 3px solid white;
+  transition: background 0.3s;
+}
+
+.avatar-upload-label:hover {
+  background: #cc9e53;
+}
+
+.avatar-upload-label svg {
+  font-size: 14px;
+  color: white;
+}
+
+.profile-username {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+  color: white;
+}
+
+/* ===== Menu trái ===== */
+.profile-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 20px;
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  width: 100%;
+}
+
+.menu-item:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.menu-item.active {
+  background: rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+}
+
+.menu-item svg {
+  font-size: 18px;
+}
+
+.logout-btn:hover {
+  background: rgba(255, 69, 69, 0.2);
+}
+
+/* ===== Nội dung phải ===== */
+.profile-content {
+  flex: 1;
+  padding: 40px;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.info-section h2,
+.password-section h2,
+.orders-section h2 {
+  font-size: 22px;
+  color: #333;
+  margin-bottom: 25px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f0f0f0;
+  font-weight: bold;
+}
+
+/* Form */
+.info-form,
+.password-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 14px;
+  color: #666;
+}
+
+.form-group input,
+.form-group select {
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  border-color: #e6bb5c;
+  outline: none;
+}
+
+/* Địa chỉ */
+.address-input-wrapper {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.edit-address-btn {
+  padding: 10px 15px;
+  background: #e6bb5c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.edit-address-btn:hover {
+  background: #cc9e53;
+}
+
+/* ===== Nút cập nhật ===== */
+.btn-update {
+  padding: 12px 32px;
+  background: #e6bb5c;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+  margin-top: 10px;
+}
+
+.btn-update:hover {
+  background: #cc9e53;
+  transform: translateY(-2px);
+}
+
+/* ===== Modal địa chỉ ===== */
+.overlay-pro {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+}
+
+.select-address-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  width: 90%;
+  max-width: 450px;
+  text-align: center;
+}
+
+.form-address-pro {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.form-address-pro:focus {
+  border-color: #e6bb5c;
+}
+
+.form-address-pro.error {
+  border-color: #ff4444;
+}
+
+.select-address-pro {
+  margin-bottom: 15px;
+}
+
+.update-address-btn {
+  margin-top: 20px;
+}
+
+.update-address-btn button:first-child {
+  background: #e6bb5c;
+  color: white;
+  margin-right: 10px;
+  outline: none;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.update-address-btn button:first-child:hover {
+  background: #cc9e53;
+}
+
+.update-address-btn button:last-child {
+  background: #f0f0f0;
+  color: #333;
+  outline: none;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.update-address-btn button:last-child:hover {
+  background: #e0e0e0;
+}
+
+.password-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.password-input-wrapper input {
+  width: 100%;
+  padding-right: 40px;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #555;
+}
+
+/* ===== PHẦN LỊCH SỬ ĐƠN HÀNG ===== */
+.orders-section {
+  width: 100%;
+}
+
+.no-orders {
+  text-align: center;
+  padding: 60px 20px;
+  color: #999;
+}
+
+.no-orders p {
+  font-size: 16px;
+  margin: 0;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Card đơn hàng */
+.order-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: box-shadow 0.3s;
+}
+
+.order-card:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Header đơn hàng */
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: #fafafa;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.order-header:hover {
+  background: #f5f5f5;
+}
+
+.order-header-left h3 {
+  margin: 0 0 5px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.order-date {
+  font-size: 13px;
+  color: #888;
+}
+
+.order-header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Trạng thái đơn hàng */
+.order-status {
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.status-pending {
+  background: #fff4e6;
+  color: #ff9800;
+}
+
+.status-confirmed {
+  background: #e3f2fd;
+  color: #2196f3;
+}
+
+.status-shipping {
+  background: #f3e5f5;
+  color: #9c27b0;
+}
+
+.status-delivered {
+  background: #e8f5e9;
+  color: #4caf50;
+}
+
+.status-cancelled {
+  background: #ffebee;
+  color: #f44336;
+}
+
+.toggle-icon {
+  color: #666;
+  font-size: 14px;
+}
+
+/* Chi tiết đơn hàng */
+.order-details {
+  padding: 20px;
+  border-top: 1px solid #e0e0e0;
+  background: #fff;
+}
+
+.order-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.order-info-item {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.order-info-item.full-width {
+  grid-column: 1 / -1;
+}
+
+.order-info-item strong {
+  font-size: 13px;
+  color: #666;
+  font-weight: 600;
+}
+
+.order-info-item span {
+  font-size: 14px;
+  color: #333;
+}
+
+/* Trạng thái thanh toán */
+.payment-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.payment-status.paid {
+  background: #e8f5e9;
+  color: #4caf50;
+}
+
+.payment-status.unpaid {
+  background: #fff4e6;
+  color: #ff9800;
+}
+
+/* Danh sách sản phẩm */
+.order-items {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.order-items h4 {
+  margin: 0 0 15px 0;
+  font-size: 15px;
+  color: #333;
+  font-weight: 600;
+}
+
+.order-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  gap: 15px;
+  align-items: center;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.item-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.item-name {
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+}
+
+.item-options {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-top: 8px;
+  font-size: 0.9em;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  padding-left: 12px;
+}
+
+.option-label {
+  font-weight: 500;
+  color: #555;
+}
+
+.option-value {
+  color: #333;
+}
+
+.item-quantity {
+  font-size: 14px;
+  color: #666;
+  padding: 4px 12px;
+  background: #fff;
+  border-radius: 4px;
+}
+
+.item-price {
+  font-size: 14px;
+  color: #b34719;
+  font-weight: 600;
+  min-width: 100px;
+  text-align: right;
+}
+
+/* Tổng tiền */
+.order-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 2px solid #e0e0e0;
+}
+
+.order-total strong {
+  font-size: 16px;
+  color: #333;
+}
+
+.total-amount {
+  font-size: 20px;
+  color: #b34719;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .profile-container {
+    flex-direction: column;
+  }
+
+  .profile-sidebar {
+    width: 100%;
+  }
+
+  .profile-content {
+    padding: 20px;
+    max-height: none;
+  }
+
+  .order-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .order-header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .order-item {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .item-price {
+    text-align: left;
+  }
+
+  .order-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Scrollbar styling */
+.profile-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.profile-content::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.profile-content::-webkit-scrollbar-thumb {
+  background: #e6bb5c;
+  border-radius: 10px;
+}
+
+.profile-content::-webkit-scrollbar-thumb:hover {
+  background: #cc9e53;
+}
+
+/* Order Actions */
+.order-actions {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.cancel-order-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.3s ease;
+  background-color: #fff;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+}
+
+.cancel-order-btn:hover:not(:disabled) {
+  background-color: #e74c3c;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(231, 76, 60, 0.2);
+}
+
+.cancel-order-btn:disabled {
+  background-color: #f5f5f5;
+  color: #999;
+  border-color: #ddd;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.cancel-order-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.cancelled-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #fee 0%, #fdd 100%);
+  color: #e74c3c;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 14px;
+  border: 1px solid #fcc;
+}
+
+.cancelled-badge svg {
+  font-size: 16px;
+  animation: shake 0.5s ease-in-out;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}

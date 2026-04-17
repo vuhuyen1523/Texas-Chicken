@@ -1,0 +1,183 @@
+/* ===== HEADER ===== */
+.head {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+/* ===== CONTAINER ===== */
+.container-pro {
+  display: flex;
+  justify-content: center;
+  background-color: #fafafa;
+  min-height: 100vh;
+}
+
+/* ===== CONTENT ===== */
+.content-pro {
+  flex: 1;
+  margin-top: 100px;
+  padding: 20px 0;
+}
+
+.content-pro h1 {
+  text-align: center;
+  font-size: 38px;
+  font-weight: 800;
+  color: #b34719;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* ===== PRODUCT GRID ===== */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  justify-items: center;
+  gap: 25px;
+  padding: 0 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ===== PRODUCT ITEM ===== */
+.product-item-pro {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-item-pro:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== IMAGE ===== */
+.product-image-home {
+  padding: 15px;
+  width: 100%;
+  max-width: 240px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+/* ===== TEXT ===== */
+.product-name {
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.product-name:hover h3 {
+  color: #b34719;
+}
+
+.product-price {
+  display: block;
+  font-size: 16px;
+  color: #ff7b00;
+  margin-bottom: 15px;
+}
+
+/* ===== BUTTON ===== */
+.product-home-btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #b34719;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  padding: 8px 14px;
+  transition: all 0.3s ease;
+  margin-bottom: 10px;
+}
+
+.product-home-btn:hover {
+  background-color: #ff7b00;
+  transform: scale(1.05);
+}
+
+/* ======================= SEARCH BOX ======================= */
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 360px;
+  margin: 0 auto 25px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 12px 18px;
+  padding-right: 55px;
+  border: 1px solid #b34719;
+  border-radius: 30px;
+  font-size: 15px;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.search-input:focus {
+  box-shadow: 0 0 10px rgba(179, 71, 25, 0.35);
+  outline: none;
+}
+
+/* Search button */
+.search-btn {
+  position: absolute;
+  right: 10px;
+  height: 36px;
+  width: 36px;
+  border: none;
+  background: #fff;
+  color: #b34719;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.25s;
+}
+
+.search-btn:hover {
+  color: #ff7b00;
+  transform: scale(1.05);
+}
+
+/* ======================= NO PRODUCT ======================= */
+.no-product {
+  width: 100%;
+  font-size: 17px;
+}
+
+/* ======================= PAGINATION ======================= */
+.pagination {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 35px 0 15px;
+}
+
+.pagination .page-btn {
+  border: none;
+  padding: 10px 15px;
+  margin: 0 3px;
+  cursor: pointer;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+}
+
+.pagination .page-btn.active {
+  background-color: #b34719;
+  color: white;
+}
+
+.pagination .page-btn:hover {
+  background-color: #d4a773;
+  color: white;
+}
